@@ -1,0 +1,1297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festividad de San Roque</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.85)), url('https://tn.com.ar/resizer/v2/en-las-estampas-del-san-roque-es-frecuente-la-figura-de-un-perro-junto-a-el-DQ4XEKVIMBBNFND33CQJIIM6ZI.jpg?auth=2e0edffb870b64753a5fad134a242dc74f60be8131052ea8c948b8cf557d4a62&width=1440');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            color: #ffffff;
+            line-height: 1.9;
+            min-height: 100vh;
+            position: relative;
+            font-size: 18px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            position: relative;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 15px;
+            background: rgba(70, 30, 15, 0.95);
+            border-radius: 15px;
+            margin-bottom: 30px;
+            border: 3px solid #d4af37;
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
+            position: relative;
+            overflow: hidden;
+            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1534447677768-be436bb09401?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            color: #d4af37;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            color: #d4af37;
+            margin: 30px 0 20px;
+            position: relative;
+            padding-bottom: 12px;
+            text-align: center;
+        }
+
+        h2::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: #d4af37;
+            border-radius: 2px;
+        }
+
+        h3 {
+            font-size: 1.8rem;
+            color: #d4af37;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: #ffffff;
+            font-weight: 400;
+        }
+
+        .triduo-section {
+            background: linear-gradient(145deg, rgba(80, 35, 15, 0.95), rgba(65, 25, 10, 0.95));
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px 0;
+            border: 3px solid #d4af37;
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.6);
+            position: relative;
+        }
+
+        .triduo-header {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .triduo-header h2 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        .triduo-header h3 {
+            font-size: 1.5rem;
+            color: #f8f5e4;
+            font-weight: 400;
+            margin-bottom: 15px;
+        }
+
+        .triduo-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .triduo-card {
+            background: rgba(94, 38, 18, 0.7);
+            border-radius: 10px;
+            padding: 20px;
+            border: 2px solid #d4af37;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        .triduo-card h4 {
+            font-size: 1.4rem;
+            color: #d4af37;
+            margin-bottom: 20px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .triduo-card ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .triduo-card li {
+            margin-bottom: 15px;
+            padding-left: 25px;
+            position: relative;
+            font-size: 1.1rem;
+        }
+
+        .triduo-card li::before {
+            content: "🔸";
+            position: absolute;
+            left: 0;
+            color: #d4af37;
+            font-size: 1.1rem;
+        }
+
+        .event-details {
+            background: rgba(60, 30, 15, 0.98);
+            border-radius: 15px;
+            padding: 25px;
+            margin: 30px 0;
+            border: 3px solid #d4af37;
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.6);
+        }
+
+        .event-details h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .details-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .detail-card {
+            background: linear-gradient(145deg, rgba(90, 35, 15, 0.98), rgba(70, 25, 10, 0.98));
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            border: 2px solid #d4af37;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        .detail-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+        }
+
+        .detail-card i {
+            font-size: 2.8rem;
+            color: #d4af37;
+            margin-bottom: 15px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.7);
+        }
+
+        .detail-card h4 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #ffffff;
+        }
+
+        .detail-card p {
+            font-size: 1.1rem;
+            font-weight: 400;
+            margin: 5px 0;
+        }
+
+        .saint-life {
+            background: rgba(60, 30, 15, 0.98);
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px 0;
+            border: 3px solid #d4af37;
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.6);
+        }
+
+        .saint-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            align-items: center;
+            margin-top: 20px;
+        }
+
+        .saint-image {
+            flex: 1;
+            min-width: 280px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+            border: 3px solid #d4af37;
+        }
+
+        .saint-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s;
+        }
+
+        .saint-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .saint-text {
+            flex: 2;
+            min-width: 280px;
+            font-size: 1.1rem;
+            text-align: justify;
+            font-weight: 400;
+            line-height: 1.8;
+            padding: 5px;
+        }
+
+        .saint-text p {
+            margin-bottom: 20px;
+            padding: 0 10px;
+        }
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .testimonial {
+            background: linear-gradient(145deg, rgba(80, 35, 15, 0.98), rgba(65, 25, 10, 0.98));
+            border-radius: 10px;
+            padding: 20px;
+            border: 2px solid #d4af37;
+            position: relative;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        .testimonial::before {
+            content: """;
+            position: absolute;
+            top: -20px;
+            left: 10px;
+            font-size: 5.5rem;
+            color: rgba(212, 175, 55, 0.15);
+            font-family: serif;
+            line-height: 1;
+        }
+
+        .testimonial p {
+            font-style: italic;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 2;
+            font-size: 1.1rem;
+            font-weight: 400;
+            line-height: 1.8;
+        }
+
+        .testimonial .author {
+            text-align: right;
+            font-weight: 600;
+            color: #d4af37;
+            font-size: 1.1rem;
+        }
+        .map-container {
+            margin: 30px 0;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+            border: 3px solid #d4af37;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 350px;
+            display: block;
+            border: none;
+        }
+
+        .address {
+            background: rgba(80, 35, 15, 0.98);
+            padding: 15px;
+            text-align: center;
+            font-size: 1.1rem;
+            border-top: 2px solid #d4af37;
+            color: #ffffff;
+            font-weight: 500;
+        }
+
+        .address i {
+            color: #d4af37;
+            margin-right: 8px;
+            font-size: 1.2rem;
+        }
+
+        .prayer {
+            text-align: center;
+            margin: 40px auto;
+            max-width: 800px;
+            padding: 30px;
+            background: rgba(60, 30, 15, 0.98);
+            border-radius: 15px;
+            border: 3px solid #d4af37;
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.6);
+        }
+
+        .prayer h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .prayer p {
+            font-size: 1.1rem;
+            font-style: italic;
+            margin: 20px 0;
+            line-height: 1.8;
+            font-weight: 400;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+            border-top: 2px solid rgba(212, 175, 55, 0.4);
+            background: rgba(40, 15, 5, 0.9);
+            border-radius: 10px;
+        }
+
+        footer p {
+            font-size: 1.1rem;
+            margin: 10px 0;
+            font-weight: 400;
+        }
+
+        .invitation-text {
+            font-size: 1.2rem;
+            margin: 20px auto;
+            max-width: 800px;
+            text-align: center;
+            line-height: 1.8;
+            color: #ffffff;
+            font-weight: 400;
+            padding: 0 15px;
+        }
+
+        /* Vela más corta y realista */
+        .candle-container {
+            position: fixed;
+            bottom: 15px;
+            right: 15px;
+            z-index: 1000;
+        }
+        
+        .candle {
+            position: relative;
+            width: 25px;
+            height: 40px;
+            background: linear-gradient(to right, #e0a526, #d4af37, #b8860b);
+            border-radius: 50% 50% 0 0;
+            box-shadow: 
+                0 0 12px #ff9d00,
+                inset -4px 0 8px rgba(0,0,0,0.1),
+                inset 4px 0 8px rgba(255,255,255,0.3);
+            margin: 0 auto;
+        }
+        
+        .candle::after {
+            content: '';
+            position: absolute;
+            top: -3px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 12px;
+            height: 6px;
+            background: #d4af37;
+            border-radius: 50%;
+            box-shadow: 0 0 6px rgba(0,0,0,0.3);
+            filter: blur(1px);
+        }
+        
+        .flame {
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 12px;
+            height: 30px;
+            background: linear-gradient(to top, #ff4500, #ff9d00, #ffff00);
+            border-radius: 50% 50% 20% 20%;
+            box-shadow: 
+                0 0 15px #ff9d00,
+                0 0 25px #ff9d00,
+                0 0 40px #ff9d00;
+            animation: flicker 3s infinite;
+            z-index: 10;
+        }
+        
+        .flame::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, #ff4500, #ff9d00);
+            border-radius: 50% 50% 20% 20%;
+            filter: blur(4px);
+            animation: flameMovement 1.5s infinite alternate;
+        }
+        
+        .flame::after {
+            content: '';
+            position: absolute;
+            top: -3px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 6px;
+            height: 12px;
+            background: #ffffff;
+            border-radius: 50%;
+            opacity: 0.7;
+            filter: blur(3px);
+            animation: whiteFlame 1s infinite alternate;
+        }
+        
+        @keyframes flicker {
+            0%, 100% { 
+                opacity: 0.95;
+                height: 30px;
+                box-shadow: 
+                    0 0 15px #ff9d00,
+                    0 0 30px #ff9d00,
+                    0 0 50px #ff9d00;
+            }
+            25% { 
+                opacity: 0.9;
+                height: 28px;
+                box-shadow: 
+                    0 0 12px #ff9d00,
+                    0 0 25px #ff9d00,
+                    0 0 45px #ff9d00;
+            }
+            50% { 
+                opacity: 0.85;
+                height: 33px;
+                box-shadow: 
+                    0 0 20px #ff9d00,
+                    0 0 35px #ff9d00,
+                    0 0 55px #ff9d00;
+            }
+            75% { 
+                opacity: 0.92;
+                height: 29px;
+                box-shadow: 
+                    0 0 18px #ff9d00,
+                    0 0 32px #ff9d00,
+                    0 0 52px #ff9d00;
+            }
+        }
+        
+        @keyframes flameMovement {
+            0%, 100% { 
+                transform: translateX(0) rotate(0deg);
+                height: 30px;
+            }
+            25% { 
+                transform: translateX(-1px) rotate(-1deg);
+                height: 28px;
+            }
+            50% { 
+                transform: translateX(2px) rotate(2deg);
+                height: 33px;
+            }
+            75% { 
+                transform: translateX(-2px) rotate(-2deg);
+                height: 29px;
+            }
+        }
+        
+        @keyframes whiteFlame {
+            0%, 100% { 
+                opacity: 0.7;
+                height: 12px;
+            }
+            50% { 
+                opacity: 0.4;
+                height: 15px;
+            }
+        }
+
+        .countdown {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 25px 0;
+            flex-wrap: wrap;
+        }
+
+        .countdown-item {
+            background: linear-gradient(145deg, rgba(90, 35, 15, 0.95), rgba(75, 30, 12, 0.95));
+            border-radius: 10px;
+            padding: 15px;
+            min-width: 90px;
+            text-align: center;
+            border: 2px solid #d4af37;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        .countdown-number {
+            font-size: 2.2rem;
+            font-weight: bold;
+            color: #d4af37;
+            text-shadow: 0 0 8px rgba(212, 175, 55, 0.7);
+        }
+
+        .countdown-label {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            color: #ffffff;
+            font-weight: 500;
+            letter-spacing: 1px;
+        }
+
+        .floating-cross {
+            position: fixed;
+            top: 15px;
+            left: 15px;
+            font-size: 1.8rem;
+            color: #d4af37;
+            animation: float 6s infinite ease-in-out;
+            z-index: 1000;
+            text-shadow: 0 0 8px rgba(212, 175, 55, 0.7);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            25% { transform: translateY(-20px) rotate(3deg); }
+            50% { transform: translateY(0) rotate(0deg); }
+            75% { transform: translateY(-15px) rotate(-3deg); }
+        }
+
+        .floating-cross.right {
+            left: auto;
+            right: 15px;
+            animation-delay: 1.5s;
+        }
+
+        .floating-cross.bottom {
+            top: auto;
+            bottom: 15px;
+            animation-delay: 3s;
+        }
+        
+        .highlight {
+            color: #d4af37;
+            font-weight: 600;
+        }
+        
+        .gold-text {
+            color: #d4af37;
+            text-shadow: 0 0 4px rgba(212, 175, 55, 0.5);
+        }
+        
+        .location-info {
+            background: rgba(90, 35, 15, 0.7);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            border-left: 3px solid #d4af37;
+            text-align: center;
+        }
+        
+        .location-info h4 {
+            font-size: 1.5rem;
+            color: #d4af37;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+        
+        .location-info p {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+        
+        .triduo-icon {
+            font-size: 2rem;
+            color: #d4af37;
+            margin-right: 12px;
+            vertical-align: middle;
+        }
+        
+        .saint-attributes {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .attribute-card {
+            background: rgba(94, 38, 18, 0.7);
+            border-radius: 8px;
+            padding: 15px;
+            width: 170px;
+            text-align: center;
+            border: 2px solid #d4af37;
+        }
+        
+        .attribute-card i {
+            font-size: 2rem;
+            color: #d4af37;
+            margin-bottom: 12px;
+        }
+        
+        .attribute-card p {
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+        
+        .historical-note {
+            background: rgba(90, 35, 15, 0.8);
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 3px solid #d4af37;
+            font-style: italic;
+            text-align: center;
+            font-size: 1rem;
+        }
+        
+        .consolidated-location {
+            background: rgba(90, 35, 15, 0.8);
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 25px;
+            border-left: 3px solid #d4af37;
+            text-align: center;
+        }
+        
+        .consolidated-location h4 {
+            font-size: 1.5rem;
+            color: #d4af37;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+        
+        .consolidated-location p {
+            font-size: 1.2rem;
+            margin: 8px 0;
+            font-weight: 500;
+        }
+        
+        .tiktok-container {
+            background: rgba(60, 30, 15, 0.98);
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px auto;
+            max-width: 700px;
+            border: 3px solid #d4af37;
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.6);
+            text-align: center;
+        }
+        
+        .tiktok-video {
+            width: 100%;
+            max-width: 300px;
+            height: 530px;
+            margin: 15px auto;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 3px solid #d4af37;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+        }
+        
+        .tiktok-video iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        .references {
+            background: rgba(40, 15, 5, 0.7);
+            border-radius: 8px;
+            padding: 15px;
+            margin: 25px auto;
+            max-width: 700px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #c0c0c0;
+        }
+        
+        .references h3 {
+            font-size: 1.2rem;
+            margin-bottom: 12px;
+            color: #d4af37;
+        }
+        
+        .references ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        
+        .references li {
+            margin-bottom: 8px;
+            font-size: 0.85rem;
+            line-height: 1.4;
+        }
+        
+        .location-badge {
+            display: inline-block;
+            background: rgba(212, 175, 55, 0.2);
+            padding: 6px 12px;
+            border-radius: 20px;
+            margin-top: 8px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            border: 1px solid #d4af37;
+        }
+        
+        .sound-control {
+            position: fixed;
+            bottom: 70px;
+            right: 15px;
+            background: rgba(212, 175, 55, 0.3);
+            border-radius: 50%;
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 1001;
+            border: 2px solid #d4af37;
+        }
+        
+        .sound-control i {
+            font-size: 1.3rem;
+            color: #d4af37;
+        }
+        
+        .music-notice {
+            background: rgba(60, 30, 15, 0.7);
+            padding: 12px;
+            border-radius: 6px;
+            margin-top: 15px;
+            text-align: center;
+            font-style: italic;
+            font-size: 0.9rem;
+        }
+
+        .audio-notice {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            background: rgba(212, 175, 55, 0.3);
+            color: #d4af37;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            z-index: 1002;
+            border: 1px solid #d4af37;
+            backdrop-filter: blur(5px);
+            animation: fadeInOut 8s forwards;
+        }
+
+        @keyframes fadeInOut {
+            0% { opacity: 0; transform: translateY(-20px); }
+            10% { opacity: 1; transform: translateY(0); }
+            90% { opacity: 1; transform: translateY(0); }
+            100% { opacity: 0; transform: translateY(-20px); }
+        }
+
+        /* Media Queries para diferentes tamaños */
+        @media (max-width: 1024px) {
+            .container {
+                padding: 25px;
+            }
+            h1 {
+                font-size: 2.5rem;
+            }
+            h2 {
+                font-size: 2rem;
+            }
+            .detail-card {
+                padding: 25px;
+            }
+            .saint-text {
+                font-size: 1.05rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            h2 {
+                font-size: 1.8rem;
+            }
+            .subtitle {
+                font-size: 1.3rem;
+            }
+            .saint-content {
+                flex-direction: column;
+            }
+            .countdown-item {
+                min-width: 80px;
+                padding: 12px;
+            }
+            .countdown-number {
+                font-size: 1.8rem;
+            }
+            .triduo-section, .event-details, .saint-life, .prayer {
+                padding: 25px;
+            }
+            .map-container iframe {
+                height: 300px;
+            }
+            .tiktok-video {
+                height: 480px;
+            }
+            .floating-cross {
+                font-size: 1.5rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+            h2 {
+                font-size: 1.6rem;
+            }
+            h3 {
+                font-size: 1.5rem;
+            }
+            .container {
+                padding: 15px;
+            }
+            header {
+                padding: 20px 10px;
+            }
+            .countdown {
+                gap: 12px;
+            }
+            .countdown-item {
+                min-width: 70px;
+                padding: 10px;
+            }
+            .countdown-number {
+                font-size: 1.5rem;
+            }
+            .countdown-label {
+                font-size: 0.8rem;
+            }
+            .triduo-section, .event-details, .saint-life, .prayer, .tiktok-container {
+                padding: 20px;
+            }
+            .detail-card, .triduo-card {
+                padding: 15px;
+            }
+            .saint-text {
+                font-size: 1rem;
+            }
+            .map-container iframe {
+                height: 250px;
+            }
+            .tiktok-video {
+                height: 400px;
+            }
+            .sound-control {
+                bottom: 60px;
+                right: 10px;
+                width: 40px;
+                height: 40px;
+            }
+            .sound-control i {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="floating-cross">✝</div>
+    <div class="floating-cross right">✝</div>
+    <div class="floating-cross bottom">✝</div>
+    
+    <div class="sound-control" id="soundControl">
+        <i class="fas fa-volume-up"></i>
+    </div>
+    
+    <!-- Audio de fondo religioso -->
+    <audio id="backgroundMusic" loop>
+        <source src="https://www.ciberiglesia.net/ftp/pub/musica/ricardo-cantalapiedra/ricardo-cantalapiedra_el-peregrino.mp3" type="audio/mpeg">
+    </audio>
+    
+    <div class="audio-notice" id="audioNotice">
+        <i class="fas fa-music"></i> Reproduciendo música de fondo
+    </div>
+    
+    <div class="container">
+        <header>
+            <h1>Festividad de San Roque</h1>
+            <div class="subtitle">Invitación Solemne para Celebrar a San Roque</div>
+            <p class="invitation-text">
+                Con gran alegría y devoción, se les invita a celebrar la festividad de <span class="gold-text">San Roque</span>, protector contra las epidemias y enfermedades. 
+                Únete a esta celebración de fe, esperanza y milagros.
+            </p>
+            
+            <div class="countdown" id="countdown">
+                <div class="countdown-item">
+                    <div class="countdown-number" id="days">00</div>
+                    <div class="countdown-label">Días</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="hours">00</div>
+                    <div class="countdown-label">Horas</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="minutes">00</div>
+                    <div class="countdown-label">Minutos</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="seconds">00</div>
+                    <div class="countdown-label">Segundos</div>
+                </div>
+            </div>
+        </header>
+        
+        <!-- Triduo en Honor a San Roque -->
+        <div class="triduo-section">
+            <div class="triduo-header">
+                <h2>TRIDUO EN HONOR A SAN ROQUE</h2>
+                <h3>Protector contra enfermedades, peregrinos, enfermeros, cirujanos y abogado de los necesitados</h3>
+            </div>
+            
+            <div class="triduo-content">
+                <div class="triduo-card">
+                    <h4><i class="fas fa-calendar-alt triduo-icon"></i> FECHAS</h4>
+                    <ul>
+                        <li><span class="highlight">Miércoles 13 de agosto:</span> 7:00 PM</li>
+                        <li><span class="highlight">Jueves 14 de agosto:</span> 7:00 PM</li>
+                        <li><span class="highlight">Viernes 15 de agosto:</span> 7:00 PM</li>
+                    </ul>
+                </div>
+                
+                <div class="triduo-card">
+                    <h4><i class="fas fa-praying-hands triduo-icon"></i> VIVIREMOS</h4>
+                    <ul>
+                        <li>Santo Rosario por los enfermos</li>
+                        <li>Reflexiones sobre la vida de San Roque</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="location-info">
+                <h4><i class="fas fa-map-marker-alt"></i> UBICACIÓN DEL TRIDUO</h4>
+                <p><span class="highlight">Casa de la Familia Martínez Cárdenas</span></p>
+                <p>Calle Juárez S/N, La Magdalena Huizachitla</p>
+                <p><em>(a un lado de la Pensión Vehicular)</em></p>
+            </div>
+        </div>
+        
+        <!-- Programa de Celebración Principal -->
+        <div class="event-details">
+            <h3>Programa de Celebración Principal</h3>
+            <div class="details-grid">
+                <div class="detail-card">
+                    <i class="fas fa-sun"></i>
+                    <h4>Mañanitas a San Roque</h4>
+                    <p><span class="highlight">16 de Agosto, 4:00 PM</span></p>
+                    <p>Comienzo de la celebración con las tradicionales mañanitas</p>
+                </div>
+                <div class="detail-card">
+                    <i class="fas fa-church"></i>
+                    <h4>Santa Misa</h4>
+                    <p><span class="highlight">16 de Agosto, 7:00 PM</span></p>
+                    <p>Ofrecida por el Pbro. Daniel Pasten San Román</p>
+                </div>
+                <div class="detail-card">
+                    <i class="fas fa-utensils"></i>
+                    <h4>Convivencia Comunitaria</h4>
+                    <p><span class="highlight">Después de la misa</span></p>
+                    <p>Alimentos tradicionales y convivencia fraterna</p>
+                </div>
+            </div>
+            
+            <!-- Ubicación consolidada para todos los eventos principales -->
+            <div class="consolidated-location">
+                <h4><i class="fas fa-map-marker-alt"></i> UBICACIÓN DE LAS CELEBRACIONES</h4>
+                <p><span class="highlight">Calle Juárez número 70</span></p>
+                <p>Frente al deportivo San Rafael</p>
+                <p>Colonia La Magdalena Huizachitla</p>
+            </div>
+        </div>
+        
+        <!-- Vida de San Roque con información actualizada -->
+        <div class="saint-life">
+            <h2>Vida de San Roque</h2>
+            <div class="saint-content">
+                <div class="saint-image">
+                    <img src="https://i.imgur.com/48zawqT.jpg" alt="San Roque - Protector contra epidemias">
+                </div>
+                <div class="saint-text">
+                    <p>San Roque nació en <span class="highlight">Montpellier, Francia</span>, hacia el año <span class="highlight">1295</span>, en el seno de una familia noble. Era hijo único del gobernador de Montpellier.</p>
+                    
+                    <p>Quedó <span class="highlight">huérfano a los 20 años</span> y distribuyó su herencia entre los pobres, tomando el hábito de peregrino. Se dirigió a Roma, pero al llegar a Italia encontró la ciudad de Acquapendente devastada por la peste. Sin temor al contagio, se dedicó a cuidar a los enfermos, curando a muchos con la señal de la cruz y sus cuidados. Se dice que realizó numerosos milagros de sanación durante esta época.</p>
+                    
+                    <p>Al contraer él mismo la peste en Piacenza, se retiró a un bosque para no ser carga para otros. Milagrosamente, un perro le llevaba cada día un pan y le lamía sus heridas hasta que sanó. Este perro se convirtió en uno de sus atributos más reconocidos en la iconografía cristiana.</p>
+                    
+                    <p>De regreso a Montpellier, no fue reconocido y fue encarcelado como espía. Murió en prisión el <span class="highlight">16 de agosto de 1327</span>. Fue canonizado por el Papa Gregorio XIV en 1591.</p>
+                    
+                    <div class="historical-note">
+                        <i class="fas fa-info-circle"></i> La Capilla de Saint Roch en Montpellier fue construida en el lugar donde nació San Roque y es un importante lugar de peregrinación.
+                    </div>
+                    
+                    <div class="saint-attributes">
+                        <div class="attribute-card">
+                            <i class="fas fa-heartbeat"></i>
+                            <p>Protector contra epidemias</p>
+                        </div>
+                        <div class="attribute-card">
+                            <i class="fas fa-hands-helping"></i>
+                            <p>Abogado de los necesitados</p>
+                        </div>
+                        <div class="attribute-card">
+                            <i class="fas fa-user-md"></i>
+                            <p>Patrono de enfermeros</p>
+                        </div>
+                        <div class="attribute-card">
+                            <i class="fas fa-walking"></i>
+                            <p>Patrono de peregrinos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Testimonios de Milagros -->
+        <div class="testimonials">
+            <h2>Testimonios de Milagros en México</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <p>"Durante la epidemia de cólera en 1833, nuestra comunidad imploró la intercesión de San Roque. Milagrosamente, los casos disminuyeron drásticamente después de realizar una novena en su honor."</p>
+                    <div class="author">- Familia Rodríguez, Guanajuato</div>
+                </div>
+                <div class="testimonial">
+                    <p>"Mi hijo estaba gravemente enfermo con fiebre alta que los médicos no podían controlar. Hice una promesa a San Roque y al día siguiente la fiebre desapareció completamente. Desde entonces, cada año participo en su festividad."</p>
+                    <div class="author">- María González, Jalisco</div>
+                </div>
+                <div class="testimonial">
+                    <p>"En 2020, durante la pandemia, nuestra parroquia comenzó a rezar a San Roque diariamente. De las 200 familias de nuestra comunidad, solo 3 tuvieron casos leves de la enfermedad, lo que consideramos una protección milagrosa."</p>
+                    <div class="author">- Comunidad de San Roque, Puebla</div>
+                </div>
+                <div class="testimonial">
+                    <p>"Mi abuela siempre contaba cómo San Roque salvó a su pueblo durante una epidemia de viruela en 1947. Los enfermos mejoraban cuando colocaban su imagen junto a ellos. Su devoción ha pasado por generaciones en nuestra familia."</p>
+                    <div class="author">- Carlos Mendoza, Michoacán</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mapa de ubicación -->
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d120528.23838942378!2d-99.099188!3d19.286307!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ce01c7b7fceb4d%3A0x1c5d9c1d2c5d5d5d!2sCalle%20Ju%C3%A1rez%2070%2C%20La%20Magdalena%20Huizachitla%2C%20M%C3%A9xico!5e0!3m2!1ses!2smx!4v1689281234567!5m2!1ses!2smx" allowfullscreen="" loading="lazy"></iframe>
+            <div class="address">
+                <i class="fas fa-map-marker-alt"></i> Calle Juárez número 70, Colonia La Magdalena Huizachitla
+            </div>
+        </div>
+        
+        <!-- Oración a San Roque -->
+        <div class="prayer">
+            <h3>Oración a San Roque</h3>
+            <p>Oh glorioso San Roque, protector contra las pestes y enfermedades, que con gran caridad cuidaste de los afligidos y con tu fe curaste a los enfermos, te pedimos que intercedas por nosotros ante Dios.</p>
+            <p>Protege a nuestras familias, comunidades y a todo el mundo de enfermedades y epidemias. Danos salud de cuerpo y alma, y la fortaleza para servir a los necesitados como tú lo hiciste.</p>
+            <p>San Roque, ruega por nosotros, para que seamos dignos de alcanzar las promesas de nuestro Señor Jesucristo. Amén.</p>
+        </div>
+        
+        <!-- Video de TikTok -->
+        <div class="tiktok-container" id="tiktokVideo">
+            <h3>Oración a San Roque en TikTok</h3>
+            <p>Escucha esta hermosa oración dedicada a San Roque</p>
+            <div class="tiktok-video">
+                <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@tubiblialatina/video/7301792315264208133" data-video-id="7301792315264208133" style="max-width: 605px;min-width: 325px;" > 
+                    <section> <a target="_blank" title="@tubiblialatina" href="https://www.tiktok.com/@tubiblialatina?refer=embed">@tubiblialatina</a> 
+                        <p></p> <a target="_blank" title="♬ sonido original - Biblia Latina" href="https://www.tiktok.com/music/sonido-original-7301792330170002182?refer=embed">♬ sonido original - Biblia Latina</a> 
+                    </section> 
+                </blockquote> 
+            </div>
+            <p class="invitation-text">
+                Video cortesía de <span class="highlight">@tubiblialatina</span> en TikTok
+            </p>
+        </div>
+        
+        <!-- Referencias APA -->
+        <div class="references">
+            <h3>Referencias</h3>
+            <ul>
+                <li>Butler, A. (1866). Vidas de los santos. Barcelona: Librería Religiosa.</li>
+                <li>De Voragine, J. (1993). La leyenda dorada. Madrid: Alianza Editorial.</li>
+            </ul>
+        </div>
+    </div>
+    
+    <footer id="pageFooter">
+        <p>¡Esperamos contar con tu presencia en esta celebración de fe y comunidad!</p>
+    </footer>
+    
+    <div class="candle-container">
+        <div class="candle">
+            <div class="flame"></div>
+        </div>
+    </div>
+    
+    <script async src="https://www.tiktok.com/embed.js"></script>
+    <script>
+        // Contador regresivo
+        function updateCountdown() {
+            const eventDate = new Date("August 16, 2024 16:00:00").getTime();
+            const now = new Date().getTime();
+            const difference = eventDate - now;
+            
+            if (difference > 0) {
+                const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+                
+                document.getElementById("days").innerText = days.toString().padStart(2, '0');
+                document.getElementById("hours").innerText = hours.toString().padStart(2, '0');
+                document.getElementById("minutes").innerText = minutes.toString().padStart(2, '0');
+                document.getElementById("seconds").innerText = seconds.toString().padStart(2, '0');
+            } else {
+                document.getElementById("countdown").innerHTML = '<div class="subtitle">¡LA CELEBRACION ESTA POR COMENZAR!</div>';
+            }
+        }
+        
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+        
+        // Efecto de velas flotantes
+        const crosses = document.querySelectorAll('.floating-cross');
+        crosses.forEach(cross => {
+            cross.addEventListener('click', function() {
+                this.style.color = '#ff9d00';
+                this.style.textShadow = '0 0 12px #ff9d00, 0 0 20px #ff9d00';
+                setTimeout(() => {
+                    this.style.color = '#d4af37';
+                    this.style.textShadow = '0 0 8px rgba(212, 175, 55, 0.7)';
+                }, 2000);
+            });
+        });
+        
+        // Control de sonido
+        const backgroundMusic = document.getElementById('backgroundMusic');
+        const soundControl = document.getElementById('soundControl');
+        const audioNotice = document.getElementById('audioNotice');
+        const pageFooter = document.getElementById('pageFooter');
+        const tiktokVideo = document.getElementById('tiktokVideo');
+        
+        // Estado inicial del sonido
+        let isPlaying = false;
+        
+        // Iniciar música automáticamente al cargar
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mostrar aviso de reproducción
+            setTimeout(() => {
+                audioNotice.style.display = 'none';
+            }, 8000);
+            
+            // Intentar reproducir automáticamente
+            backgroundMusic.volume = 0.6;
+            const playPromise = backgroundMusic.play();
+            
+            if (playPromise !== undefined) {
+                playPromise.then(() => {
+                    isPlaying = true;
+                    soundControl.innerHTML = '<i class="fas fa-volume-up"></i>';
+                }).catch(error => {
+                    // Si falla la reproducción automática, mostrar instrucciones
+                    soundControl.innerHTML = '<i class="fas fa-play"></i>';
+                    audioNotice.innerHTML = '<i class="fas fa-music"></i> Toca para iniciar la música';
+                    audioNotice.style.animation = 'none';
+                    audioNotice.style.opacity = '1';
+                });
+            }
+        });
+        
+        // Control manual del sonido
+        soundControl.addEventListener('click', function() {
+            if (isPlaying) {
+                backgroundMusic.pause();
+                soundControl.innerHTML = '<i class="fas fa-volume-mute"></i>';
+            } else {
+                backgroundMusic.play();
+                soundControl.innerHTML = '<i class="fas fa-volume-up"></i>';
+            }
+            isPlaying = !isPlaying;
+        });
+        
+        // Detener música al llegar al final de la página o al video
+        window.addEventListener('scroll', function() {
+            const footerPosition = pageFooter.getBoundingClientRect().top;
+            const videoPosition = tiktokVideo.getBoundingClientRect().top;
+            const windowHeight = window.innerHeight;
+            
+            // Detener si el footer es visible o el video está en el viewport
+            if (footerPosition < windowHeight || (videoPosition < windowHeight && videoPosition > 0)) {
+                backgroundMusic.pause();
+                soundControl.innerHTML = '<i class="fas fa-volume-mute"></i>';
+                isPlaying = false;
+            }
+        });
+        
+        // Detectar cuando el video está en el viewport
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    backgroundMusic.pause();
+                    soundControl.innerHTML = '<i class="fas fa-volume-mute"></i>';
+                    isPlaying = false;
+                }
+            });
+        }, { threshold: 0.5 });
+        
+        observer.observe(tiktokVideo);
+        
+        // Permitir al usuario iniciar la música en cualquier momento
+        document.addEventListener('click', function initAudio() {
+            if (!isPlaying) {
+                backgroundMusic.play().then(() => {
+                    isPlaying = true;
+                    soundControl.innerHTML = '<i class="fas fa-volume-up"></i>';
+                });
+            }
+        });
+    </script>
+</body>
+</html>
